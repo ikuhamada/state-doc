@@ -419,9 +419,7 @@ Type or write the following to use these modules
 
 .. code:: bash
 
-	module load fj
-	module load fjmpi
-	module load mpi-fftw
+	module load odyssey
 
 
 Loaded modules are followings:
@@ -429,7 +427,7 @@ Loaded modules are followings:
 .. code:: bash
 
 	Currently Loaded Modulefiles:
-	 1) fjmpi/1.2.39   2) fj/1.2.39(default)   3) mpi-fftw/3.3.9  
+	 1) fjmpi/1.2.43   2) fj/1.2.43(default)   3) odyssey  
 
 
 Change the directory to ``STATE/src`` and copy the source code ``state-5.6.15.tgz`` from my directory, and unpack the source code there:
